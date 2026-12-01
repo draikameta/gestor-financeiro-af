@@ -1,0 +1,48 @@
+<header class="topo">
+  <h1>Gestor Financeiro Pessoal</h1>
+</header>
+
+<main class="pagina">
+  @if (mensagemErro) {
+    <div class="erro">{{ mensagemErro }}</div>
+  }
+
+  <app-resumo [transacoes]="transacoes" />
+
+  <div class="colunas">
+    <section class="painel">
+      <app-formulario-transacao
+        [transacao]="transacaoEmEdicao"
+        (salvar)="salvar($event)"
+        (cancelar)="cancelarEdicao()"
+      />
+    </section>
+
+    <section class="painel">
+      <app-grafico-pizza [transacoes]="transacoes" (recarregar)="carregar()" />
+    </section>
+  </div>
+
+  <section class="painel">
+    <div class="filtros">
+      <h2>Movimentações</h2>
+      <select [(ngModel)]="filtroTipo">
+        <option value="">Todos os tipos</option>
+        <option value="receita">Receitas</option>
+        <option value="despesa">Despesas</option>
+      </select>
+      <select [(ngModel)]="filtroCategoria">
+        <option value="">Todas as categorias</option>
+        @for (c of categorias; track c.nome) {
+          <option [value]="c.nome">{{ c.nome }}</option>
+        }
+      </select>
+    </div>
+
+    <app-lista-transacoes
+      [transacoes]="transacoesFiltradas"
+      (editar)="editar($event)"
+      (excluir)="excluir($event)"
+    />
+  </section>
+</main>

@@ -1,0 +1,11 @@
+:host { display: block; min-height: 100vh; background: #f3f4f6; font-family: system-ui, sans-serif; color: #111827; }
+.topo { background: #1e293b; color: #fff; padding: 16px 24px; }
+.topo h1 { margin: 0; font-size: 1.4rem; }
+.pagina { max-width: 1000px; margin: 0 auto; padding: 24px; display: flex; flex-direction: column; gap: 20px; }
+.colunas { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.painel { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 1px 3px rgba(0, 0, 0, .08); }
+.filtros { display: flex; gap: 10px; align-items: center; margin-bottom: 12px; flex-wrap: wrap; }
+.filtros h2 { margin: 0 auto 0 0; font-size: 1.1rem; }
+.filtros select { padding: 6px; border-radius: 6px; border: 1px solid #d1d5db; }
+.erro { background: #fee2e2; color: #991b1b; padding: 12px; border-radius: 8px; }
+@media (max-width: 760px) { .colunas { grid-template-columns: 1fr; } }
