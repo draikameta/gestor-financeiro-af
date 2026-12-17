@@ -1,4 +1,6 @@
-# Gestor Financeiro Pessoal - Avaliação Final de Desenvolvimento Web e Frontend
+# Gestor Financeiro Pessoal — projeto acadêmico FACENS
+
+> Avaliação final de Desenvolvimento Web e Front-End. Projeto acadêmico, não produto comercial. A versão atual não possui autenticação de usuários.
 
 Aplicação para controle financeiro pessoal: cadastro de receitas e despesas por categoria, data e valor, com saldo, filtros, cores por categoria e gráfico de pizza (bônus).
 
